@@ -1,12 +1,16 @@
 <div align="center">
 
-# Leonardo Fabián Vélez Bravo
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Leonardo%20F.%20V%C3%A9lez%20Bravo&fontSize=38&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer%20%C2%B7%20CS%20Student%20%C2%B7%20Ecuador%20%F0%9F%87%AA%F0%9F%87%A8&descAlignY=58&descSize=16" width="100%" alt="Header"/>
 
-### 💻 Software Developer · 🎓 CS Student · 🇪🇨 Ecuador
+<a href="https://github.com/LeonardoVelez23">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Flutter+%26+Mobile+Developer+%F0%9F%93%B1;Java+%C2%B7+Spring+Boot+%C2%B7+Angular+%E2%98%95;AI+%26+Interoperability+Research+%F0%9F%94%AC;Building+things+that+actually+work+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-velez23)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonardovelez981@gmail.com)
-
+![Profile views](https://komarev.com/ghpvc/?username=LeonardoVelez23&style=for-the-badge&color=7aa2f7&label=Profile+views)
 
 </div>
 
@@ -18,67 +22,57 @@
 
 **ES:** Estudiante universitario enfocado en el desarrollo de software e inteligencia artificial, con sólidos conocimientos técnicos y motivación por aplicar sus habilidades en entornos reales. Aprendizaje rápido y compromiso constante.
 
-- 🎓 Studying **Computer Science** at ESPAM MFL (2023 – present)
-- 💼 Working as **Software Developer** at **Red Code Integrations** (Jan 2026 – present)
-- 📍 Based in Calceta, Manabí, Ecuador
-- 📱 Developed **HVQ Contigo** — Flutter app for Hospital Vozandes, including its telemedicine module
-- 🔭 Researching: *Interoperability strategies for deploying experimental AI models into production-grade systems*
+## ⚡ Right Now / Actualmente
+
+| | |
+|---|---|
+| 💼 **Work** | Software Developer @ **Red Code Integrations** (Jan 2026 – present) |
+| 🎓 **Study** | Computer Science @ **ESPAM MFL** (2023 – present) |
+| 📱 **Shipped** | **HVQ Contigo** — Flutter app for Hospital Vozandes, incl. telemedicine module |
+| 🔬 **Research** | *Interoperability strategies for deploying experimental AI models into production-grade systems* |
+| 🤖 **Learning** | Building with the **Claude API** & AI agents |
+| 📍 **Location** | Calceta, Manabí, Ecuador |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages / Lenguajes
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+<div align="center">
 
-### Frameworks & Tools
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Apache CXF](https://img.shields.io/badge/Apache_CXF-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![JBoss EAP](https://img.shields.io/badge/JBoss_EAP-CC0000?style=for-the-badge&logo=redhat&logoColor=white)
-![WebSphere](https://img.shields.io/badge/WebSphere-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
-![JasperReports](https://img.shields.io/badge/JasperReports-0D6EFD?style=for-the-badge&logo=jaspersoft&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Apache Karaf](https://img.shields.io/badge/Apache_Karaf_(OSGi)-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+**Languages / Lenguajes**
 
-### Databases / Bases de Datos
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+<img src="https://skillicons.dev/icons?i=dart,java,py,ts,js,php,kotlin,swift,cs,c,cpp,html,css,sass&perline=14&theme=dark" alt="Languages"/>
 
-### Tools / Herramientas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
-![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+**Frameworks & Platforms**
+
+<img src="https://skillicons.dev/icons?i=flutter,angular,spring,laravel,docker,apple,androidstudio&theme=dark" alt="Frameworks"/>
+
+![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Apache CXF](https://img.shields.io/badge/Apache_CXF-D22128?style=flat-square&logo=apache&logoColor=white)
+![Apache Karaf](https://img.shields.io/badge/Apache_Karaf_(OSGi)-D22128?style=flat-square&logo=apache&logoColor=white)
+![JBoss EAP](https://img.shields.io/badge/JBoss_EAP-CC0000?style=flat-square&logo=redhat&logoColor=white)
+![WebSphere](https://img.shields.io/badge/WebSphere-054ADA?style=flat-square&logo=ibm&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![JasperReports](https://img.shields.io/badge/JasperReports-0D6EFD?style=flat-square&logo=jaspersoft&logoColor=white)
+
+**Databases / Bases de Datos**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="Databases"/>
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+**Tools / Herramientas**
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket,linux,fedora,redhat,maven&theme=dark" alt="Tools"/>
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+
+</div>
 
 ---
 
@@ -189,5 +183,7 @@ Research on software architectures bridging the gap between experimental AI mode
 📩 **leonardovelez981@gmail.com** · 📍 **Calceta, Manabí, Ecuador**
 
 *"Building things that actually work."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
