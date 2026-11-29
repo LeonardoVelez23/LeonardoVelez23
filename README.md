@@ -35,6 +35,15 @@
 
 ---
 
+## 🏆 Achievements / Logros
+
+- 🥇 **1st Place — TerriTech Hackathon · VIII CITIC 2026** (ESPAM MFL, Nov 2026) with **[AquaAlerta](https://github.com/LeonardoVelez23/AquaAlerta)** as team **Circuitados:404** — **91.33 pts**
+- ❤️ **Audience Favorite / Favorito del público** — CITIC 2026 hackathon, **187 votes**
+
+*Primer lugar del TerriTech Hackathon en el VIII Congreso CITIC 2026, bajo el lema "Tecnología e Innovación para el Desarrollo Sostenible", y ganador del voto del público.*
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
